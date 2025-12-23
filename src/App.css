@@ -1,0 +1,104 @@
+/* Sidebar Styles */
+.customizable-option {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+  font-weight: bold;
+}
+.filter-group {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 20px 0;
+  cursor: pointer;
+}
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.filter-status {
+  color: #888;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 40px 20px;
+  margin-top: 50px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.subscribe-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.subscribe-box input {
+  background: transparent;
+  border: 1px solid #fff;
+  padding: 10px;
+  color: #fff;
+  width: 250px;
+}
+.subscribe-box button {
+  background: transparent;
+  border: 1px solid #666;
+  color: #666;
+  padding: 10px 25px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.footer-links h3,
+.social-links h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ccc;
+  cursor: pointer;
+}
+.payment-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.pay-box {
+  border: 1px solid #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.copyright {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 40px;
+  color: #888;
+}
+
+/* Responsive Mobile Footer */
+@media (max-width: 768px) {
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .subscribe-box input {
+    width: 100%;
+  }
+}
